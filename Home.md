@@ -1,18 +1,14 @@
 # Downscaling Project
 
 ## Overview
-Welcome to the Downscaling Project! This project focuses on optimizing the selection of Census Planning Areas (CPAs) based on the Levelized Cost of Energy (LCOE) to meet specific energy requirements. The goal is to downscale CPAs for each cluster and select those with the lowest LCOE to produce the required megawatts (MW) of energy.
+Welcome to the Downscaling Project! This project focuses on optimizing the selection of Candidate Project Areas (CPAs) based on the Levelized Cost of Electricity (LCOE) to meet specific energy requirements. The goal is to downscale CPAs for each cluster and select those with the lowest LCOE to produce the required megawatts (MW) of energy.
 
 ## Contents
 - [Introduction](#introduction)
 - [Data Sources](#data-sources)
-- [Project Structure](#project-structure)
-- [Installation](#installation)
 - [Usage](#usage)
 - [Functions and Modules](#functions-and-modules)
 - [Results](#results)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Introduction
 The Downscaling Project is designed to:
