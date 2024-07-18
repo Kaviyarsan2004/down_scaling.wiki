@@ -23,6 +23,7 @@ The Downscaling Project is designed to:
 - **Geographical Data**: Contains geographical information for CPAs, including geometries.
 
 ## Project Structure
+"""
 downscaling_project/
 │
 ├── data/
@@ -39,3 +40,5 @@ downscaling_project/
 │ └── selected_cpas_utilitypv.csv
 │
 └── README.md
+
+"""
